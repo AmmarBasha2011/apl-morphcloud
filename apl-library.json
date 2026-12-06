@@ -1,0 +1,20 @@
+{
+  "name": "morphcloud",
+  "package": "morphcloud",
+  "version": "1.0.0",
+  "title": "مكتبة morphcloud — مكتبة morphcloud للغة APL للغة APL",
+  "description": "مكتبة morphcloud للغة APL. كلمات عربية للغة APL تلف حزمة morphcloud.",
+  "entry": "morphcloud_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "morphcloud"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "morphcloud"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-morphcloud"
+}
