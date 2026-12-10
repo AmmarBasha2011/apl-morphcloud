@@ -3,7 +3,7 @@
  "package": "morphcloud",
  "version": "1.0.0",
  "title": "مكتبة morphcloud للغة APL",
- "description": "مكتبة morphcloud للغة APL. كلمات عربية للغة APL تلف حزمة morphcloud.",
+ "description": "إدارة أجهزة سحابية عبر Morph Cloud بأسماء عربية: الإعدادات وملفاتها.",
  "entry": "morphcloud_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
